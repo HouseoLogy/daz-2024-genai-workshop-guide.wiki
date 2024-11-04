@@ -1,6 +1,3 @@
-# 1 - Introduction to Amazon Bedrock
-
-
 ##  Introduction to Generative AI with Amazon Bedrock
 
 Welcome to the first module of our workshop! In this section, you'll learn how to use the power of generative AI for creating compelling media content.
